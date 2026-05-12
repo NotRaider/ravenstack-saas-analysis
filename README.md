@@ -3,6 +3,9 @@
 ## Project Overview
 This project provides a high-level performance analysis for Ravenstack, a SaaS provider. The dashboard is designed for executive decision-making, focusing on Monthly Recurring Revenue (MRR) growth, customer acquisition, and industry penetration.
 
+<img width="1502" height="866" alt="image" src="https://github.com/user-attachments/assets/17fb3213-0845-4de0-a0ed-d8544a199d88" />
+
+
 ## Key Insights
 * **Revenue Performance:** Total revenue has reached **$11.3M**, showing a strong upward trend into 2024.
 * **Customer Base:** Currently supporting **500 active customers** across multiple global regions.
